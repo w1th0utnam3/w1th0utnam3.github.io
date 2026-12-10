@@ -103,6 +103,22 @@ img {
   max-width:100%;
 }
 
+/* Thesis and publications: same width of the picture column in all lists (as wide as the
+   column of the publications list was before, determined by its content) */
+table.pubs {
+  table-layout:fixed;
+}
+
+table.pubs td:first-child {
+  width:180px;
+}
+
+@media (max-width: 640px) {
+  table.pubs td:first-child {
+    width:40%;
+  }
+}
+
 header {
   width:270px;
   float:right;
